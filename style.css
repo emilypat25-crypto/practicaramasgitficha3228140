@@ -1,0 +1,62 @@
+.contenedor {
+    /*contenedor padre*/
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+    display: flex;
+    gap: 20px;
+    background-color: rgb(78, 61, 56);
+
+}
+
+.contenedor-conciertos {
+    width: 70%;
+     display:flex;
+    flex-wrap: wrap; 
+    /* flex-direction: row; */
+    /*Si los elementos no caben se ubica cada uno debajo de otro*/
+    gap: 50px;
+    margin: 4%;
+    /* flex-direction: column; para que cada uno de los elementos se alargue */
+}
+
+.banner {
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    background-size: cover;
+    background-position: center center;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 5%;
+    color: rgb(255, 255, 255);
+}
+
+.card {
+    border-radius: 10px;
+    min-height: 200px;
+    font-weight: bolder;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    /*para ocultar lo que se salga del contenedor */
+    background-size: cover;
+    background-position: center;
+    /* width: 25%; */
+    flex: 1 1 calc(25%);
+    color: rgb(255, 255, 255);
+}
+
+.card .texto {
+    height: 100%;
+    /*Debe ser el 100% del contenedor para que los elementos*/
+    display: flex;
+    /* cada texto se ajusta al ancho de la card*/
+    flex-direction: column;
+    /*colocarse en columnas*/
+    justify-content: space-between;
+    /*dejar espacio entre textos de arriba hacia abajo*/
+}
